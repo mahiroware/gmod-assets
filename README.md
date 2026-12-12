@@ -37,7 +37,7 @@ Nissan Skyline GT-R R32 para el chip `starfall/r32` (sistema de autos de badd).
 
 - `r32_wheel.txt`: rueda OBJ (eje de giro = Y, cara exterior = +Y, radio 11.21, sin camber: lo pone el chip). Grupos `tire`, `face` (llanta Rays TE37), `cap`, `disc`, `caliper`, `caliper_m` (pinza espejada para el lado derecho).
 - `r32_steeringwheel.txt`: volante OBJ (X = eje de la columna hacia el conductor). Grupos `rim`, `spokes`, `hub`, `logo`, `bolts`.
-- `idle.ogg`, `low.ogg`, `mid.ogg`, `high.ogg`: loops de motor (RB26) de 4 s en mono, normalizados a -10 dB (ref. ~690 / 3180 / 5630 / 6140 rpm). `backfire_1..4.ogg`: estallidos del mod; `backfire_1..4_fx.ogg`: los mismos en 4 tramos de 1.5 s (seco / apagado de frente / lejos con eco / tras pared), los que usa el chip. `blowoff.ogg` (BOV), `turbo.ogg` (silbido del turbo, loop), `horn.ogg` (bocina del mod). v2: loops 10 dB mas fuertes (-9 dB con limitador).
+- `idle.ogg`, `low.ogg`, `mid.ogg`, `high.ogg`: loops de motor (RB26) de 4 s en mono, normalizados a -10 dB (ref. ~690 / 3180 / 5630 / 6140 rpm). `backfire_1..4.ogg`: estallidos del mod; `backfire_1..4_fx.ogg`: los mismos en 4 tramos de 1.5 s (seco / apagado de frente / lejos con eco / tras pared), los que usa el chip. `blowoff.ogg` (BOV), `turbo.ogg` (silbido del turbo sintetizado, loop de 1.8 kHz + aire), `horn.ogg` (bocina del mod). v2: loops 10 dB mas fuertes (-9 dB con limitador).
 
 ### Créditos
 
