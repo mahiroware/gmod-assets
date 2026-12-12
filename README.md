@@ -30,3 +30,16 @@ Honda Civic 3ra gen "Kanjo" para el chip `starfall/civic` (sistema de autos de b
 
 Sacado del mod de Assetto Corsa "Honda Civic Kanjo Hellspec V2" (D1ablO / Hellspec, v2.0.1 por ACTK; sonido por gaya factory).
 Convertido a ejes de Source; los sonidos se recortaron y pasaron a loops. Los derechos son de sus autores.
+
+## r32/
+
+Nissan Skyline GT-R R32 para el chip `starfall/r32` (sistema de autos de badd).
+
+- `r32_wheel.txt`: rueda OBJ (eje de giro = Y, cara exterior = +Y, radio 11.21, sin camber: lo pone el chip). Grupos `tire`, `face` (llanta Rays TE37), `cap`, `disc`, `caliper`, `caliper_m` (pinza espejada para el lado derecho).
+- `r32_steeringwheel.txt`: volante OBJ (X = eje de la columna hacia el conductor). Grupos `rim`, `spokes`, `hub`, `logo`, `bolts`.
+- `idle.ogg`, `low.ogg`, `mid.ogg`, `high.ogg`: loops de motor (RB26) de 4 s en mono, normalizados a -10 dB (ref. ~690 / 3180 / 5630 / 6140 rpm). `backfire_1..4.ogg`: estallidos del mod; `backfire_1..4_fx.ogg`: los mismos en 4 tramos de 1.5 s (seco / apagado de frente / lejos con eco / tras pared), los que usa el chip. `blowoff.ogg` (BOV), `horn.ogg` (bocina del mod).
+
+### Créditos
+
+Sacado del mod de Assetto Corsa "Nissan Skyline GTR R32 hellspec" (modelo de Kaiser y Trawa, sonido amafmod, física y gomas D1ablO / Hellspec).
+Convertido a ejes de Source; los sonidos se recortaron y pasaron a loops. Los derechos son de sus autores.
