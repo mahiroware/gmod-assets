@@ -7,7 +7,7 @@ Assets para scripts de StarfallEx (Garry's Mod), pensados para cargarse con `htt
 Llanta **Work VS-KF** con neumático, en formato OBJ (texto) para `mesh.createFromObj`.
 
 - Ejes Source: Z arriba, eje de giro = Y, cara exterior = +Y. Escala real: radio de la goma 13.0, ancho 11.2.
-- Grupos (`g`): `rim`, `rim2`, `rim3` (cromo), `tire`, `tread` (goma), `nutz`, `cap`, `lugnut`.
+- Grupos (`g`): `face` (cara / rayos, gunmetal), `rim`, `rim2` (barril y labio, cromo), `tire`, `tread` (goma), `nutz`, `cap`, `lugnut`.
   Cada grupo tiene menos de 20.000 triángulos (límite de vértices por malla).
 - Link raw: `https://raw.githubusercontent.com/mahiroware/gmod-assets/main/chaser/chaser_wheel.txt`
 
@@ -15,5 +15,5 @@ Llanta **Work VS-KF** con neumático, en formato OBJ (texto) para `mesh.createFr
 
 Modelo original: **"Work VS-KF" por gunis.david** (Sketchfab), licencia
 [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
-Cambios: convertido a ejes de Source, dividido en grupos por pieza, se quitaron vértices sin usar
+Cambios: convertido a ejes de Source, dividido en grupos por pieza (cara y labio separados), se quitaron vértices sin usar
 y se corrigió el orden de 11 caras invertidas.
