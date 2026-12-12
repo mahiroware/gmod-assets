@@ -17,3 +17,16 @@ Modelo original: **"Work VS-KF" por gunis.david** (Sketchfab), licencia
 [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 Cambios: convertido a ejes de Source, dividido en grupos por pieza (cara y labio separados), se quitaron vértices sin usar
 y se corrigió el orden de 11 caras invertidas.
+
+## civic/
+
+Honda Civic 3ra gen "Kanjo" para el chip `starfall/civic` (sistema de autos de badd).
+
+- `civic_wheel.txt`: rueda OBJ (eje de giro = Y, cara exterior = +Y, radio 11.40). Grupos `tire`, `face` (llanta SSR), `cap`, `disc`, `caliper`, `caliper_m` (pinza espejada para el lado derecho).
+- `civic_steeringwheel.txt`: volante OBJ (X = eje de la columna hacia el conductor). Grupos `rim`, `spokes`, `hub`, `logo`, `bolts`.
+- `idle.ogg`, `low.ogg`, `mid.ogg`, `high.ogg`: loops de motor de 4 s en mono (ref. ~1030 / 3660 / 6120 / 7220 rpm). `horn.ogg` (bocina en loop), `blowoff.ogg` (flutter del turbo).
+
+### Créditos
+
+Sacado del mod de Assetto Corsa "Honda Civic Kanjo Hellspec V2" (D1ablO / Hellspec, v2.0.1 por ACTK; sonido por gaya factory).
+Convertido a ejes de Source; los sonidos se recortaron y pasaron a loops. Los derechos son de sus autores.
