@@ -24,7 +24,7 @@ Honda Civic 3ra gen "Kanjo" para el chip `starfall/civic` (sistema de autos de b
 
 - `civic_wheel.txt`: rueda OBJ (eje de giro = Y, cara exterior = +Y, radio 11.40). Grupos `tire`, `face` (llanta SSR), `cap`, `disc`, `caliper`, `caliper_m` (pinza espejada para el lado derecho).
 - `civic_steeringwheel.txt`: volante OBJ (X = eje de la columna hacia el conductor). Grupos `rim`, `spokes`, `hub`, `logo`, `bolts`.
-- `idle.ogg`, `low.ogg`, `mid.ogg`, `high.ogg`: loops de motor de 4 s en mono, normalizados a -10 dB (ref. ~1030 / 3660 / 6120 / 7220 rpm). `backfire_1..4.ogg`: estallidos del escape. `horn.ogg` (bocina en loop), `blowoff.ogg` (flutter del turbo).
+- `idle.ogg`, `low.ogg`, `mid.ogg`, `high.ogg`: loops de motor de 4 s en mono, normalizados a -10 dB (ref. ~1030 / 3660 / 6120 / 7220 rpm). `backfire_1..4.ogg`: estallidos del escape (del mod). `backfire_street_1..4.ogg`: estallidos "street" de badd (los que usa el chip). `horn.ogg` (bocina en loop), `blowoff.ogg` (flutter del turbo).
 
 ### Créditos
 
