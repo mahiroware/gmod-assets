@@ -43,3 +43,15 @@ Nissan Skyline GT-R R32 para el chip `starfall/r32` (sistema de autos de badd).
 
 Sacado del mod de Assetto Corsa "Nissan Skyline GTR R32 hellspec" (modelo de Kaiser y Trawa, sonido amafmod, física y gomas D1ablO / Hellspec).
 Convertido a ejes de Source; los sonidos se recortaron y pasaron a loops. Los derechos son de sus autores.
+
+## scp513/
+
+Campana SCP-513 para el chip `starfall/05_SCP_Entidades/scp-513.txt`.
+
+- `bell1.ogg`: la campana cuando la tocan. `bell2.ogg`, `bell3.ogg`: el sonido de cuando descubris a SCP-513-1 (el chip elige uno al azar).
+
+### Créditos y licencia
+
+Sonidos de **SCP - Containment Breach** (Undertow Games), licencia
+[Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0)](https://creativecommons.org/licenses/by-sa/3.0/).
+Sin cambios, solo renombrados (`SFX/SCP/513/Bell1-3.ogg`). Basado en SCP-513 de la SCP Wiki.
