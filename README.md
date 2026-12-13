@@ -49,9 +49,11 @@ Convertido a ejes de Source; los sonidos se recortaron y pasaron a loops. Los de
 Campana SCP-513 para el chip `starfall/05_SCP_Entidades/scp-513.txt`.
 
 - `bell1.ogg`: la campana cuando la tocan. `bell2.ogg`, `bell3.ogg`: el sonido de cuando descubris a SCP-513-1 (el chip elige uno al azar).
+- `pickitem.ogg`: ruido de metal al agarrar o golpear la campana (`SFX/Interact/PickItem2.ogg`, el sonido del item 513 en el juego).
+- `horror1..4.ogg`: golpes de susto cuando ves a SCP-513-1 (`SFX/Horror/Horror5, 7, 9, 10.ogg`).
 
 ### Créditos y licencia
 
 Sonidos de **SCP - Containment Breach** (Undertow Games), licencia
 [Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0)](https://creativecommons.org/licenses/by-sa/3.0/).
-Sin cambios, solo renombrados (`SFX/SCP/513/Bell1-3.ogg`). Basado en SCP-513 de la SCP Wiki.
+Sin cambios, solo renombrados. Basado en SCP-513 de la SCP Wiki.
