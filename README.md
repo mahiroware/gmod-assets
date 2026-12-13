@@ -51,6 +51,7 @@ Campana SCP-513 para el chip `starfall/05_SCP_Entidades/scp-513.txt`.
 - `bell1.ogg`: la campana cuando la tocan. `bell2.ogg`, `bell3.ogg`: el sonido de cuando descubris a SCP-513-1 (el chip elige uno al azar).
 - `pickitem.ogg`: ruido de metal al agarrar o golpear la campana (`SFX/Interact/PickItem2.ogg`, el sonido del item 513 en el juego).
 - `horror1..4.ogg`: golpes de susto cuando ves a SCP-513-1 (`SFX/Horror/Horror5, 7, 9, 10.ogg`).
+- `handsymbol.png`: la mano que aparece al mirar la campana (`GFX/handsymbol.png`, 256x256).
 
 ### Créditos y licencia
 
